@@ -1,4 +1,4 @@
-# Simulador de cajero automático (ATM)
+# Simulador de cajero automático (ATM) (Proyecto.py)
 
 Simulador de un cajero automático bancario hecho en Python. Permite administrar clientes, hacer operaciones bancarias y detectar transacciones que podrían ser fraudulentas usando un modelo de inteligencia artificial.
 
